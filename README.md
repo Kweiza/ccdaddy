@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is deprecated and no longer maintained.** It receives no
+> further releases, fixes or security updates, and issues and pull requests
+> here will not be answered.
+
 <p align="center">
   <img src="assets/ccdad-tui.png" width="1100"
        alt="ccdad terminal dashboard showing separate Claude and Codex accounts, quota usage, reset times, active and serving accounts, an unsubscribed account, and keyboard shortcuts.">
